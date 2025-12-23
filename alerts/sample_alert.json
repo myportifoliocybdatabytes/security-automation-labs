@@ -1,0 +1,8 @@
+{
+  "alert_id": "A-1001",
+  "alert_type": "Suspicious Login",
+  "source_ip": "185.220.101.45",
+  "username": "admin",
+  "timestamp": "2025-01-10T10:15:00Z",
+  "severity": "medium"
+}
